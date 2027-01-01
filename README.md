@@ -31,6 +31,7 @@
 | [0046-permutations](https://github.com/Poojan2006/leetcodes/tree/master/0046-permutations) |
 | [0075-sort-colors](https://github.com/Poojan2006/leetcodes/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Poojan2006/leetcodes/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/Poojan2006/leetcodes/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/Poojan2006/leetcodes/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Poojan2006/leetcodes/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Poojan2006/leetcodes/tree/master/0268-missing-number) |
@@ -106,6 +107,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Poojan2006/leetcodes/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/Poojan2006/leetcodes/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Poojan2006/leetcodes/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Poojan2006/leetcodes/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Poojan2006/leetcodes/tree/master/0268-missing-number) |
